@@ -1,3 +1,11 @@
+/*
+ * Simon Says - Arduino Memory Game
+ * COMP 120 - Project 2
+ * Adrian Lis and Eric Lis
+ *
+ * A memory game using two LEDs, two pushbuttons,
+ * and a piezo speaker with 20 levels of difficulty.
+ */
 const int LEFT_LED_PIN = 12;
 const int RIGHT_LED_PIN = 11;
 const int LEFT_BUTTON_PIN = 7;
